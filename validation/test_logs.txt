@@ -1,0 +1,8 @@
+=== SWYNEX Task 01: Time-Series Validation Suite ===
+
+[T01 - Normal input] PASS | Processed 160 rows; sorted_by_sku_date=True; internal_gaps=0
+[T02 - Missing or empty input] PASS | ValueError raised: Input dataset is empty (0 rows).
+[T03 - Constraint violation] PASS | ValueError raised: Constraint violation: 'units' contains negative values.
+[T04 - Synthetic date gap detection] PASS | Sorted dates; gap_detected=1; missing_days_before=2 (no future values used)
+
+Saved validation results to validation/validation-template.csv
